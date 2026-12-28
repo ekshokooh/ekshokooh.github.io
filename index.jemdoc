@@ -6,37 +6,36 @@
 ~~~
 {}{img_left}{ESK24_1.JPG}{Esmaeil Keyvanshokooh}{180}{180}{}
 [https://ekshokooh.github.io/ Esmaeil Keyvanshokooh] \n
-Assistant Professor \n
+Associate Professor \n
 [https://mays.tamu.edu/department-of-information-and-operations-management/ Department of Information & Operations Management] \n
 [https://mays.tamu.edu/ Mays Business School, Texas A&M University]\n 
 E-mail: keyvan-at-tamu-dot-edu \n 
 E-mail: ekshokooh-at-gmail-dot-com \n
 [https://scholar.google.com/citations?hl=en&user=U178RcIAAAAJ&view_op=list_works&sortby=pubdate Google Scholar] \n
-[https://twitter.com/esmaeilkeyvan Twitter] \n
+[https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=3243033 SSRN] \n
 [https://www.linkedin.com/in/esmaeil-keyvanshokooh-52387546/  Linkedin] \n
-[https://www.researchgate.net/profile/Esmaeil_Keyvanshokooh ResearchGate] \n
 ~~~
 
 == About Me
-I am an Assistant Professor of Information & Operations Management at the [https://mays.tamu.edu/ Mays Business School, Texas A&M University]. I am also a research affiliate faculty at [https://tamids.tamu.edu/ Texas A&M Data Science Institute (TAMIDS)] and [https://health.tamu.edu/tbc/about.html Texas A&M Telehealth Institute]. I received my Ph.D. degree in *Operations Research* in May 2021 from the [https://umich.edu/ University of Michigan, Ann Arbor]. I earned an M.A. in *Statistics* from the University of Michigan, and a M.S. in Industrial Engineering and Operations Research from the Iowa State University. Before my Ph.D. studies, I worked as a Machine Learning & Operation Research Analyst at Norfolk Southern Corporation, Atlanta, Georgia.\n
+I am an Associate Professor of Information & Operations Management at the [https://mays.tamu.edu/ Mays Business School, Texas A&M University]. I am also a Faculty Fellow at [https://tamids.tamu.edu/ Texas A&M Data Science Institute (TAMIDS)], [https://healthcare-access.tamu.edu/ Texas A&M Institute for Healthcare Access], and [https://health.tamu.edu/tbc/about.html Texas A&M Telehealth Institute]. I received my Ph.D. degree in *Operations Research* in May 2021 from the [https://umich.edu/ University of Michigan, Ann Arbor]. I earned an M.A. in *Statistics* from the University of Michigan, and a M.S. in Industrial Engineering and Operations Research from the Iowa State University. Before my Ph.D. studies, I worked as a Machine Learning & Operation Research Analyst at Norfolk Southern Corporation, Atlanta, Georgia.\n
 
 == About My Research Interests
 
-My research focuses on developing data-driven decision-making methodologies that integrate machine learning (ML) theory, artificial intelligence (AI) tools, and optimization algorithms, with particular emphasis on establishing rigorous theoretical performance guarantees. I am especially interested in problems that not only present rich theoretical challenges but also arise from real-world needs with significant societal impact. By bridging theoretical foundations with practical applications, my work aims to produce research that is both theoretically elegant and practically relevant.
+My research focuses on developing sequential decision-making methodologies that integrate machine learning (ML) theory, optimization algorithms, and emerging artificial intelligence (AI) tools, particularly large language models (LLMs), with particular emphasis on establishing rigorous theoretical performance guarantees. I am especially interested in problems that not only present rich theoretical challenges but also arise from real-world needs. By bridging theoretical foundations with practical applications, my work aims to produce research that is both theoretically elegant and practically relevant.
 
 #My research interests lie at developing data-driven decision-making methodologies through integrating machine learning (ML) theory, artificial intelligence (AI) tools, and optimization algorithms, with emphasis on deriving their theoretical performance guarantees. My research problems are motivated by real-world needs with both societal impacts and interesting theoretical challenges. \n #aiming to establish theoretically elegant and practically relevant research.\n
 
 - *Methodologies*: Sequential Decision-Making Algorithms, Data-Driven Optimization, LLM-based Decision-Making, Human-AI Collaboration. \n
 #- For applications, my research seeks practical solutions by developing or leveraging state-of-the-art analytics methodologies to yield insights and new functionality, and to address real-world needs raised by different industries and healthcare institutions. 
 #My research problems are motivated by the practice and data of my collaborators in Mayo Clinic, Massachusetts General Hospital, Michigan Medicine, Kellogg Eye Center, and St. Joseph Hospital.
-- *Applications*: Healthcare and Public Policy, Service Operations, Precision Medicine, Applications of AI and ML for Societal Impacts. \n
+- *Applications*: Healthcare and Public Policy, Service Operations Management, Supply Chain Management, Applications of AI and ML for Societal Impacts. \n
 
 #- Previously, I have also explored topics related to revenue management, dynamic pricing, logistics and supply chain management. 
 
 - More information on my work can be found on my [https://ekshokooh.github.io/publication.html Publication] page and [https://scholar.google.com/citations?hl=en&user=U178RcIAAAAJ&view_op=list_works&sortby=pubdate Google Scholar].
 
 -- Academic Collaborators: I'm actively taking on more projects. If you have an interesting problem that intersects with some of my work and interest, or are looking for a new problem, please reach out over email.
--- Prospective Students: I'm always looking for PhD and master students with strong backgrounds in machine learning theory and data-driven optimization. Please reach out over email if you are interested. 
+-- Prospective Students: I'm always looking for PhD and master students with strong backgrounds in ML theory, LLMs, and data-driven optimization. Please reach out over email if you are interested. 
 
 == Selected Honors and Awards
 
@@ -73,14 +72,16 @@ My research focuses on developing data-driven decision-making methodologies that
 - *Judge* for MSOM Best Student Paper Competition (2023, 2024, 2025, 2026).
 - *Judge* for INFORMS Pierskalla Award for the Best Paper in Healthcare (2025, 2026).
 - *Judge* for INFORMS Health Applications Society (HAS) Best Student Paper Competition (2026).
-- *Juge* for INFORMS Public Sector Operations Research (PSOR) Best Paper Competition (2026).
+- *Jugde* for INFORMS Public Sector Operations Research (PSOR) Best Paper Competition (2026).
 - *Judge* for POMS College of Healthcare Operations Management (CHOM) Best Paper Competition (2025, 2026).
 - *Judge* for DSI Best Paper for Healthcare Management (2026).
 - *Judge* for MSOM Service Operations SIG Conference and MSOM Healthcare Operations SIG Conference (2021, 2022, 2023, 2024, 2025, 2026).
-- *Journal Referee* for Management Science, Operations Research, Manufacturing & Service Operations Management, Production & Operations Management, Journal of Operations Management, Naval Research Logistics, IISE Transactions, Healthcare Management Science, etc.
+- *Journal Referee* for Management Science, Operations Research, Manufacturing & Service Operations Management, Production & Operations Management, Naval Research Logistics, Healthcare Management Science, etc.
 
 == Research Grants
 - National Institute of Health (NIH), Design and Assessment of Fair Algorithms for Counterfactual Explanations to Generate Digital Role Models for Patients with Type-2 Diabetes and Hypertension ($293K).
+
+- TAMU Targeted Proposal Teams (TPT) Proposal Planning Grant, The Next-Generation Green ICU: Human-Centered Decision Intelligence Platform for Reducing Medication Waste and Unnecessary Oxygen Use ($80K).
 
 - TAMU Provost's Office Research Excellence  Grant ($10K).
 
